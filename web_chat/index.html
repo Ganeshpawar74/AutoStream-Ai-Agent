@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AutoStream Chat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <section id="chat-container" class="chat-container" aria-label="Chat interface">
+      <header class="chat-header">
+        <h1 class="chat-title">AutoStream AI Agent</h1>
+      </header>
+
+      <div id="messages" class="messages" aria-live="polite">
+        <!-- Initial agent greeting -->
+        <div class="message agent-message">
+          <div class="message-body">Hello! Welcome to AutoStream AI Agent. What can I help you with today?</div>
+          <div class="meta"><time class="timestamp">now</time></div>
+        </div>
+      </div>
+
+      <div id="typing-indicator" class="typing-indicator" aria-hidden="true">Agent is typing…</div>
+
+      <form id="input-form" class="input-form" action="#" onsubmit="return false;">
+        <input id="message-input" class="message-input" type="text" placeholder="Type your message..." autocomplete="off" />
+        <button id="send-btn" class="send-btn" type="button">Send</button>
+      </form>
+
+      <aside id="conv-state" class="conv-state" aria-hidden="true">
+        <details>
+          <summary>Conversation State (debug)</summary>
+          <pre id="conv-state-json">No state yet.</pre>
+        </details>
+      </aside>
+
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

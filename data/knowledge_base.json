@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-01-11",
+    "domain": "SaaS AI Agent"
+  },
+  "pricing": {
+    "plans": [
+      {
+        "id": "basic",
+        "name": "Basic Plan",
+        "price": {
+          "amount": 29,
+          "currency": "USD",
+          "billing_cycle": "monthly"
+        },
+        "features": {
+          "videos_per_month": 10,
+          "video_resolution": "720p",
+          "ai_captions": false
+        }
+      },
+      {
+        "id": "pro",
+        "name": "Pro Plan",
+        "price": {
+          "amount": 79,
+          "currency": "USD",
+          "billing_cycle": "monthly"
+        },
+        "features": {
+          "videos_per_month": "unlimited",
+          "video_resolution": "4K",
+          "ai_captions": true
+        }
+      }
+    ]
+  },
+  "policies": {
+    "refunds": {
+      "window_days": 7,
+      "description": "No refunds after 7 days",
+      "condition": "after_7_days"
+    },
+    "support": [
+      {
+        "tier": "basic",
+        "plan_id": "basic",
+        "availability": "Business hours",
+        "description": "Limited support during business hours"
+      },
+      {
+        "tier": "premium",
+        "plan_id": "pro",
+        "availability": "24/7",
+        "description": "24/7 customer support for Pro plan members"
+      }
+    ]
+  }
+}
