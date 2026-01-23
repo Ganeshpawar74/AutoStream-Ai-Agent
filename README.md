@@ -294,7 +294,7 @@ View logs to understand agent decisions:
 ```bash
 # Logs written to logs/ directory
 # Enable debug logging in config.py
-LOG_LEVEL = "DEBUG"
+LOG_LEVEL = "DEBUG"M
 ```
 
 Check state at any time with:
@@ -317,14 +317,9 @@ For production, consider:
 6. **Error Handling** - Sentry for error tracking
 
 ---
-
-## License
-
-MIT License - See LICENSE file for details
-
 ## Support
 
-For issues, questions, or feature requests, please contact: support@autostream.io
+For issues, questions, or feature requests, please contact: ganeshppawar864@gmail.com
 
 ---
 
